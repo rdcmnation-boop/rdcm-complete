@@ -306,9 +306,9 @@ Update ElevenLabs voice_id:
 **Feature Requests:** Suggest on GitHub
 **Email:** rdcmnation@gmail.com
 
-## License
+## License and ownership
 
-MIT License - Feel free to use and modify
+© 2026 RDCM NATION, INC. All rights reserved. This code, design and content are proprietary and confidential. No copying, modification, distribution or reuse without written permission from RDCM NATION, INC. See [LICENSE](LICENSE).
 
 ## Disclaimer
 
